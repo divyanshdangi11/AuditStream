@@ -1,0 +1,65 @@
+{
+  "report_id": "RPT-UNKNOWN-20260327044321",
+  "generated_at": "2026-03-27T04:43:21.734755",
+  "human_verified": false,
+  "invoice_summary": {
+    "invoice_no": null,
+    "po_number": null,
+    "vendor_name": null,
+    "total_amount": null,
+    "currency": null
+  },
+  "recommendation": "reject",
+  "discrepancies_count": 5,
+  "human_override": null,
+  "report": "# Invoice Audit Report \n\n## Executive Summary \nA critical review of the invoice data revealed significant gaps and validation failures, leading to a recommendation of rejection. The invoice is incomplete and requires essential information to be provided before it can be processed further. \n\n## Validation Status\n- Data Validation: **FAIL**\n- Business Validation: **FAIL**\n- ERP Status: **no_po**\n\n## Key Findings\n- ⚠️ Missing required fields: *invoice number, date, currency, and total amount.* \n- ❌ Lack of PO number prevents further validation. \n- ❌ Unknown original language and no translation performed. \n\n## Recommendation \n**REJECT** the invoice in its current form. The invoice is incomplete and fails to meet basic data requirements, making it impossible to validate and process. The vendor must resubmit the invoice with all mandatory fields completed and a valid PO number provided. \n\n## Action Items\n- Return the invoice to the vendor with a request for the missing information. \n- Once the required fields are provided, perform another audit to ensure the invoice's validity. \n\nThis report concludes that the invoice is not ready for processing and requires immediate corrective action from the vendor.",
+  "full_data": {
+    "invoice_data": {},
+    "validation_result": {
+      "invoice_no": null,
+      "is_valid": false,
+      "recommendation": "reject",
+      "discrepancies": [
+        {
+          "field": "invoice_no",
+          "issue": "missing",
+          "severity": "warning",
+          "message": "Required field invoice_no is missing"
+        },
+        {
+          "field": "invoice_date",
+          "issue": "missing",
+          "severity": "warning",
+          "message": "Required field invoice_date is missing"
+        },
+        {
+          "field": "currency",
+          "issue": "missing",
+          "severity": "warning",
+          "message": "Required field currency is missing"
+        },
+        {
+          "field": "total_amount",
+          "issue": "missing",
+          "severity": "warning",
+          "message": "Required field total_amount is missing"
+        },
+        {
+          "field": "po_number",
+          "issue": "missing_po",
+          "severity": "error",
+          "message": "Cannot validate without PO number"
+        }
+      ],
+      "missing_fields": [
+        "invoice_no",
+        "invoice_date",
+        "currency",
+        "total_amount"
+      ],
+      "data_validation_passed": false,
+      "business_validation_passed": false,
+      "erp_match_status": "no_po"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "report_id": "RPT-INV-1001-20260327042513",
+  "generated_at": "2026-03-27T04:25:13.772723",
+  "human_verified": true,
+  "invoice_summary": {
+    "invoice_no": "INV-1001",
+    "po_number": "PO-1001",
+    "vendor_name": "Global Logistics Ltd",
+    "total_amount": 1617.0,
+    "currency": "USD"
+  },
+  "recommendation": "approve",
+  "discrepancies_count": 1,
+  "human_override": {
+    "decision": "approve",
+    "reason": "Can be approved, as discussed earlier",
+    "original_recommendation": "manual_review",
+    "timestamp": "2026-03-27T04:25:04.777609"
+  },
+  "report": "HUMAN VERIFIED \n\n# Invoice Audit Report for INV-1001 \n\n## Executive Summary\nGlobal Logistics Ltd.'s invoice INV-1001, dated March 14, 2025, totaling USD 1,617.00, has been audited. The invoice passed data validation but failed business validation due to a price discrepancy for SKU-002, exceeding the 5% tolerance limit. \n\n## Validation Status\n- Data Validation: ✅ PASS\n- Business Validation: ❌ FAIL\n- ERP Status: ⚠️ discrepancy\n\n## Key Findings\n1. SKU-002 Price Discrepancy: The price for SKU-002 differs by 16.7%, exceeding the 5% tolerance limit. \n2. No Translation Needed: The invoice was in English, and no translation was required. \n3. No Missing Fields: All necessary fields are populated. \n\n## Recommendation \n**APPROVE**\n\nWhile the invoice initially triggered a **MANUAL_REVIEW** recommendation due to the price discrepancy, further human review has approved it. The discrepancy is not significant enough to warrant rejection, and the invoice can be processed. \n\n## Human Verification\nThis invoice was flagged for manual review but has been HUMAN VERIFIED and APPROVED. The human reviewer's decision overrides the initial recommendation, and the invoice can be processed as normal. The reviewer's reasoning: \"Can be approved, as discussed earlier.\"",
+  "full_data": {
+    "invoice_data": {
+      "invoice_no": "INV-1001",
+      "invoice_date": "14 March 2025",
+      "po_number": "PO-1001",
+      "vendor_name": "Global Logistics Ltd",
+      "currency": "USD",
+      "subtotal": 1470.0,
+      "tax_amount": 147.0,
+      "total_amount": 1617.0,
+      "line_items": [
+        {
+          "item_code": "SKU-001",
+          "description": "Pallet Wrapping Film",
+          "qty": 50,
+          "unit_price": 12.0,
+          "total": 600.0
+        },
+        {
+          "item_code": "SKU-002",
+          "description": "Industrial Gloves",
+          "qty": 120,
+          "unit_price": 3.5,
+          "total": 420.0
+        },
+        {
+          "item_code": "SKU-003",
+          "description": "Safety Helmets",
+          "qty": 30,
+          "unit_price": 15.0,
+          "total": 450.0
+        }
+      ],
+      "raw_text": "Global Logistics Ltd\n12 Harbor Street, London, UK\nInvoice No: INV-1001\nInvoice Date: 14 March 2025\nPO Reference: PO-1001\n----------------------------------------------------\nItem Code | Description | Qty | Unit | Total\n----------------------------------------------------\nSKU-001 | Pallet Wrapping Film | 50 | 12.00| 600.00\nSKU-002 | Industrial Gloves |120 | 3.50 | 420.00\nSKU-003 | Safety Helmets | 30 |15.00 | 450.00\n----------------------------------------------------\nSubtotal: $1470.00\nTax (10%): $147.00\nTotal: $1617.00\n----------------------------------------------------",
+      "original_language": "English",
+      "translation_confidence": 1.0,
+      "was_translated": false
+    },
+    "validation_result": {
+      "invoice_no": "INV-1001",
+      "is_valid": false,
+      "recommendation": "approve",
+      "discrepancies": [
+        {
+          "field": "SKU-002.unit_price",
+          "issue": "price_discrepancy",
+          "severity": "warning",
+          "expected": 3.0,
+          "actual": 3.5,
+          "difference_percent": 16.67,
+          "message": "SKU-002: Price differs by 16.7% (tolerance: 5%)"
+        }
+      ],
+      "missing_fields": [],
+      "data_validation_passed": true,
+      "business_validation_passed": false,
+      "erp_match_status": "discrepancy",
+      "human_override": {
+        "decision": "approve",
+        "reason": "Can be approved, as discussed earlier",
+        "original_recommendation": "manual_review",
+        "timestamp": "2026-03-27T04:25:04.777609"
+      }
+    }
+  }
+}

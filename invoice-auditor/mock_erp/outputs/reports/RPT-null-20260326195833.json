@@ -1,0 +1,71 @@
+{
+  "report_id": "RPT-null-20260326195833",
+  "generated_at": "2026-03-26T19:58:33.352202",
+  "human_verified": true,
+  "invoice_summary": {
+    "invoice_no": "null",
+    "po_number": "PO-1006",
+    "vendor_name": "OceanFreight Pvt Ltd",
+    "total_amount": 44000.0,
+    "currency": "INR"
+  },
+  "recommendation": "approve",
+  "discrepancies_count": 1,
+  "human_override": {
+    "decision": "approve",
+    "reason": "approved by abhi",
+    "original_recommendation": "manual_review",
+    "timestamp": "2026-03-26T19:58:25.521035"
+  },
+  "report": "HUMAN VERIFIED \n\n# Invoice Audit Report for PO-1006 \n\n## Executive Summary\nOceanFreight Pvt Ltd's invoice, dated 1 June 2025, for INR 44,000, has been audited. The invoice passed business validation and ERP status checks, but failed data validation due to a missing required field. \n\n## Validation Status\n- Data Validation: ❌ FAIL\n- Business Validation: ✅ PASS\n- ERP Status: ✅ MATCH\n\n## Key Findings\n1. ⚠️ Warning: The required field \"invoice_number\" is missing, which is critical for unique identification and tracking. \n2. 📊 Other line item details and amounts appear accurate and consistent with the PO. \n3. The vendor information and date are clear and valid. \n\n## Recommendation \n**APPROVE** \nDespite the missing invoice number, the human reviewer, Abhi, has approved this invoice. The decision is based on the minor nature of the discrepancy and the otherwise accurate and valid invoice details. \n\n## Human Verification\n- Original Recommendation: MANUAL_REVIEW\n- Human Decision: APPROVE\n- Reason: Approved by Abhi\n- Verified by: Human Reviewer\n\nThis report concludes that while there is a minor discrepancy, the invoice is otherwise valid and can be processed for payment.",
+  "full_data": {
+    "invoice_data": {
+      "invoice_no": "null",
+      "invoice_date": "1 June 2025",
+      "po_number": "PO-1006",
+      "vendor_name": "OceanFreight Pvt Ltd",
+      "currency": "INR",
+      "subtotal": 40000.0,
+      "tax_amount": 4000.0,
+      "total_amount": 44000.0,
+      "line_items": [
+        {
+          "item_code": "SKU-501",
+          "description": "Container Transport",
+          "qty": 5.0,
+          "unit_price": 8000.0,
+          "total": 40000.0
+        }
+      ],
+      "raw_text": "OceanFreight Pvt Ltd\n3 Coastal Road, Mumbai, India\nDate: 1 June 2025\nPO: PO-1006\n------------------------------------------------\nItem Code | Description | Qty | Unit | Total\n------------------------------------------------\nSKU-501 | Container Transport | 5 | 8000 | 40000\n------------------------------------------------\nSubtotal: 40000\nTax (10%): 4000\nTotal: 44000\n------------------------------------------------",
+      "original_language": "English",
+      "translation_confidence": 1.0,
+      "was_translated": false
+    },
+    "validation_result": {
+      "invoice_no": "null",
+      "is_valid": false,
+      "recommendation": "approve",
+      "discrepancies": [
+        {
+          "field": "invoice_no",
+          "issue": "missing",
+          "severity": "warning",
+          "message": "Required field invoice_no is missing"
+        }
+      ],
+      "missing_fields": [
+        "invoice_no"
+      ],
+      "data_validation_passed": false,
+      "business_validation_passed": true,
+      "erp_match_status": "match",
+      "human_override": {
+        "decision": "approve",
+        "reason": "approved by abhi",
+        "original_recommendation": "manual_review",
+        "timestamp": "2026-03-26T19:58:25.521035"
+      }
+    }
+  }
+}

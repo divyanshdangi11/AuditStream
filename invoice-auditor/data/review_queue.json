@@ -1,0 +1,80 @@
+[
+  {
+    "invoice_no": "INV-1001",
+    "file_path": "data/incoming/INV_EN_001.pdf",
+    "state": {
+      "file_path": "data/incoming/INV_EN_001.pdf",
+      "raw_text": "Global Logistics Ltd\n12 Harbor Street, London, UK\nInvoice No: INV-1001\nInvoice Date: 14 March 2025\nPO Reference: PO-1001\n----------------------------------------------------\nItem Code | Description | Qty | Unit | Total\n----------------------------------------------------\nSKU-001 | Pallet Wrapping Film | 50 | 12.00| 600.00\nSKU-002 | Industrial Gloves |120 | 3.50 | 420.00\nSKU-003 | Safety Helmets | 30 |15.00 | 450.00\n----------------------------------------------------\nSubtotal: $1470.00\nTax (10%): $147.00\nTotal: $1617.00\n----------------------------------------------------",
+      "translated_text": "Global Logistics Ltd\n12 Harbor Street, London, UK\nInvoice No: INV-1001\nInvoice Date: 14 March 2025\nPO Reference: PO-1001\n----------------------------------------------------\nItem Code | Description | Qty | Unit | Total\n----------------------------------------------------\nSKU-001 | Pallet Wrapping Film | 50 | 12.00| 600.00\nSKU-002 | Industrial Gloves |120 | 3.50 | 420.00\nSKU-003 | Safety Helmets | 30 |15.00 | 450.00\n----------------------------------------------------\nSubtotal: $1470.00\nTax (10%): $147.00\nTotal: $1617.00\n----------------------------------------------------",
+      "original_language": "English",
+      "translation_confidence": 1.0,
+      "was_translated": false,
+      "invoice_data": {
+        "invoice_no": "INV-1001",
+        "invoice_date": "14 March 2025",
+        "po_number": "PO-1001",
+        "vendor_name": "Global Logistics Ltd",
+        "currency": "USD",
+        "subtotal": 1470.0,
+        "tax_amount": 147.0,
+        "total_amount": 1617.0,
+        "line_items": [
+          {
+            "item_code": "SKU-001",
+            "description": "Pallet Wrapping Film",
+            "qty": 50,
+            "unit_price": 12.0,
+            "total": 600.0
+          },
+          {
+            "item_code": "SKU-002",
+            "description": "Industrial Gloves",
+            "qty": 120,
+            "unit_price": 3.5,
+            "total": 420.0
+          },
+          {
+            "item_code": "SKU-003",
+            "description": "Safety Helmets",
+            "qty": 30,
+            "unit_price": 15.0,
+            "total": 450.0
+          }
+        ],
+        "raw_text": "Global Logistics Ltd\n12 Harbor Street, London, UK\nInvoice No: INV-1001\nInvoice Date: 14 March 2025\nPO Reference: PO-1001\n----------------------------------------------------\nItem Code | Description | Qty | Unit | Total\n----------------------------------------------------\nSKU-001 | Pallet Wrapping Film | 50 | 12.00| 600.00\nSKU-002 | Industrial Gloves |120 | 3.50 | 420.00\nSKU-003 | Safety Helmets | 30 |15.00 | 450.00\n----------------------------------------------------\nSubtotal: $1470.00\nTax (10%): $147.00\nTotal: $1617.00\n----------------------------------------------------",
+        "original_language": "English",
+        "translation_confidence": 1.0,
+        "was_translated": false
+      },
+      "validation_result": {
+        "invoice_no": "INV-1001",
+        "is_valid": false,
+        "recommendation": "manual_review",
+        "discrepancies": [
+          {
+            "field": "SKU-002.unit_price",
+            "issue": "price_discrepancy",
+            "severity": "warning",
+            "expected": 3.0,
+            "actual": 3.5,
+            "difference_percent": 16.67,
+            "message": "SKU-002: Price differs by 16.7% (tolerance: 5%)"
+          }
+        ],
+        "missing_fields": [],
+        "data_validation_passed": true,
+        "business_validation_passed": false,
+        "erp_match_status": "discrepancy"
+      },
+      "report_text": "",
+      "report_path": "",
+      "rag_query": "",
+      "rag_answer": "",
+      "rag_sources": [],
+      "rag_evaluation": {},
+      "status": "awaiting_human_review",
+      "error": ""
+    },
+    "timestamp": "2026-03-27T05:47:17.909747"
+  }
+]
